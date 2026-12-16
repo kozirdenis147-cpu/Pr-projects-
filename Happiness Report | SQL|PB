@@ -1,0 +1,15 @@
+# Happiness Across The World - Power BI | SQL
+Дашборд - Happiness Rate, оцінюємо розрахунок того, наскільки люди в країні щасливі, із додатковими показниками, попередньо дані були оброблені в SQL.
+
+
+## Структура звіту та модель даних
+- **Основна таблиця даних (`happines_rate`):** містить показники по країнах (`country`), рейтинг, який посідає країна за показником щастя (`rank` - place by happiness), різниці значень (`rate difference`, `place difference`), показник свободи (`freedom`), у вигляді ВВП беремо середній розрахунок на столицю (`gdp rate per ca...`), рік звіту (`year of report`) та допоміжні міри на кшталт `Unique Countries`.
+- **Таблиця режимів (`Selection\Cards`):** керує режимами вибору країн (`Mode`: `Single` та `Multiple`) і об'єднує ключові KPI-міри (`Happiness Rate`, `Freedom Rate`, `Place By Happiness`, `GDP Rate Per Capital`, `World Avg Score Of Happiness`).
+- **Візуалізація та навігація:**
+  - KPI-картки (`World Avg Score Of Happiness`, `Countries Listed`, `Happiness Rate`, `Freedom Rate`, `Place By Happiness`, `GDP Rate Per Capital`, `Happiness Rate Difference`).
+  - Перемикач режиму аналізу (`Single` / `Multiple`), пошук і вибір країн, фільтр за роками (`2018`, `2019`) та кнопка скидання всіх фільтрів.
+  - Стовпчаста діаграма по країнах і роках, точкова діаграма порівняння з економікою та інтерактивна карта світу.
+
+DAX:
+Було обрано використати структуру порівняння країн за показниками через Slicer, який вибирає по одній - багатьох країнах.
+Cards = знову ж таки, можна вибрати для однієї країни, можна вибрати для групи країн.
